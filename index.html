@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>She Can Foundation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,300;1,9..144,700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- Ambient blobs -->
+  <div class="blob blob-1" aria-hidden="true"></div>
+  <div class="blob blob-2" aria-hidden="true"></div>
+
+  <!-- ── Navbar ────────────────────────────────────── -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" aria-label="She Can Foundation home">She <span>Can</span></a>
+    <ul class="nav-links" aria-label="Navigation links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#mission">Mission</a></li>
+      <li><a href="#contact">Volunteer</a></li>
+      <li><a href="#contact" class="nav-cta">Join Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="menu">
+    <a href="#about" role="menuitem">About</a>
+    <a href="#mission" role="menuitem">Mission</a>
+    <a href="#contact" role="menuitem">Volunteer</a>
+    <a href="#contact" role="menuitem">Join Us →</a>
+  </div>
+
+  <!-- ── Hero ─────────────────────────────────────── -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <div class="hero-inner">
+      <div class="hero-eyebrow" aria-hidden="true">
+        <span></span>
+        Women Empowerment Initiative
+        <span></span>
+      </div>
+      <h1 class="hero-title" id="hero-heading">
+        Empowering Women<br />
+        Through <em>Technology</em><br />
+        &amp; <span class="gradient-word">Education</span>
+      </h1>
+      <p class="hero-sub">
+        She Can Foundation is dedicated to breaking barriers, building skills,
+        and igniting ambition in every woman — because her story isn't over yet.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Volunteer With Us</a>
+        <a href="#about" class="btn-ghost">Learn Our Story</a>
+      </div>
+
+      <div class="hero-stats" aria-label="Foundation impact statistics">
+        <div class="stat-pill"><strong>2,400+</strong><span>Women Trained</span></div>
+        <div class="stat-pill"><strong>18</strong><span>Cities Reached</span></div>
+        <div class="stat-pill"><strong>94%</strong><span>Employment Rate</span></div>
+        <div class="stat-pill"><strong>6 yrs</strong><span>Of Impact</span></div>
+      </div>
+    </div>
+    <div class="hero-divider" aria-hidden="true"></div>
+  </section>
+
+  <!-- ── About ─────────────────────────────────────── -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="section-label">Who We Are</span>
+        <h2 class="section-title" id="about-heading">
+          Built on the belief that <em>every woman</em> deserves a chance
+        </h2>
+        <p>She Can Foundation was born from a simple truth: talent is equally distributed, but opportunity is not. We
+          exist to change that equation — one skill, one story, one breakthrough at a time.</p>
+        <p>We partner with communities, corporations, and change-makers to deliver <strong>practical tech
+            education</strong>, mentorship, and career support to women who face systemic barriers to economic
+          participation.</p>
+        <p>Our approach is holistic — addressing digital literacy, financial empowerment, mental resilience, and
+          professional networking — because real empowerment is multi-dimensional.</p>
+        <a href="#contact" class="btn-primary" style="margin-top:1.2rem;display:inline-block">Partner With Us</a>
+      </div>
+
+      <div class="about-visual reveal" aria-label="Our core values">
+        <div class="value-card">
+          <span class="value-icon" aria-hidden="true">🔥</span>
+          <h4>Ambition</h4>
+          <p>We nurture bold dreams and provide the tools to pursue them without apology.</p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon" aria-hidden="true">🤝</span>
+          <h4>Solidarity</h4>
+          <p>Strength multiplies when women lift each other. Community is our foundation.</p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon" aria-hidden="true">🌱</span>
+          <h4>Growth</h4>
+          <p>Continuous learning and curiosity are the currencies of lasting change.</p>
+        </div>
+        <div class="value-card">
+          <span class="value-icon" aria-hidden="true">💡</span>
+          <h4>Innovation</h4>
+          <p>We embrace technology as the great equalizer — and teach others to do the same.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Mission / Pillars ─────────────────────────── -->
+  <section id="mission" aria-labelledby="mission-heading">
+    <div class="mission-inner">
+      <div class="mission-header reveal">
+        <div>
+          <span class="section-label">Our Pillars</span>
+          <h2 class="section-title" id="mission-heading">
+            Three pillars,<br /><em>one purpose</em>
+          </h2>
+        </div>
+        <p class="mission-lead">
+          Every program we run, every workshop we host, every partnership we build
+          flows from these three foundational commitments.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card reveal">
+          <div class="pillar-num" aria-hidden="true">01</div>
+          <h3>Digital Literacy</h3>
+          <p>From coding fundamentals to data analytics, we equip women with in-demand tech skills that translate
+            directly into career opportunities in the modern economy.</p>
+        </div>
+        <div class="pillar-card reveal" style="transition-delay:0.1s">
+          <div class="pillar-num" aria-hidden="true">02</div>
+          <h3>Mentorship &amp; Network</h3>
+          <p>Every learner is matched with an industry mentor and plugged into our growing alumni network — because who
+            you know matters as much as what you know.</p>
+        </div>
+        <div class="pillar-card reveal" style="transition-delay:0.2s">
+          <div class="pillar-num" aria-hidden="true">03</div>
+          <h3>Financial Agency</h3>
+          <p>Workshops on entrepreneurship, savings, investment, and negotiation build the financial confidence to own
+            one's future — professionally and personally.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact / Volunteer Form ──────────────────── -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <span class="section-label">Get Involved</span>
+        <h2 class="section-title" id="contact-heading">
+          Ready to make<br /><em>a difference?</em>
+        </h2>
+        <p>Whether you want to volunteer, partner, donate, or simply learn more — we'd love to hear from you. Every
+          message matters. Every act of solidarity counts.</p>
+
+        <div class="contact-item">
+          <div class="contact-item-icon" aria-hidden="true">📍</div>
+          <span>Headquartered in India · Programs Nationwide</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon" aria-hidden="true">📧</div>
+          <span>hello@sheccanfoundation.org</span>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon" aria-hidden="true">🌐</div>
+          <span>Open to global volunteers &amp; remote mentors</span>
+        </div>
+      </div>
+
+      <div class="form-card reveal" style="transition-delay:0.15s">
+        <form id="contact-form" novalidate aria-label="Volunteer and contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Priya Sharma" autocomplete="name" />
+              <div class="input-error" id="name-error" role="alert">Please enter your name.</div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="priya@email.com" autocomplete="email" />
+              <div class="input-error" id="email-error" role="alert">Enter a valid email address.</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="interest">I want to…</label>
+            <select id="interest" name="interest" aria-label="Select your area of interest">
+              <option value="" disabled selected>Choose your interest</option>
+              <option value="volunteer">Volunteer as a mentor</option>
+              <option value="partner">Corporate partnership</option>
+              <option value="donate">Make a donation</option>
+              <option value="learn">Learn more about programs</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message"
+              placeholder="Tell us how you'd like to get involved, or ask us anything…"></textarea>
+            <div class="input-error" id="message-error" role="alert">Please write a brief message.</div>
+          </div>
+          <button type="submit" class="submit-btn" id="submit-btn">
+            Send Message →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">She <span>Can</span> Foundation</div>
+        <div class="footer-tagline">Empowering women through technology &amp; education</div>
+      </div>
+      <ul class="footer-links" aria-label="Footer navigation">
+        <li><a href="#about">About</a></li>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#contact">Volunteer</a></li>
+        <li><a href="#contact">Donate</a></li>
+      </ul>
+      <div class="footer-social" aria-label="Social media links">
+        <a href="#" class="social-btn" aria-label="Instagram">𝕀</a>
+        <a href="#" class="social-btn" aria-label="Twitter/X">𝕏</a>
+        <a href="#" class="social-btn" aria-label="LinkedIn">𝕃</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2024 She Can Foundation. All rights reserved. Built with ♥ for every woman who dares to
+      dream.</p>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <div class="toast-check" aria-hidden="true">✓</div>
+    Form Submitted Successfully — We'll be in touch soon!
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
